@@ -1,4 +1,5 @@
 import 'package:material_ui/material_ui.dart';
+import 'package:product_api_app/product_grid_page.dart';
 
 // ============================================================
 // FUNCTION: main()
@@ -49,6 +50,7 @@ class MyApp extends StatelessWidget {
       ),
 
       // HOME: the first screen the user sees
+      home: ProductGridPage(),
     );
   }
 }
